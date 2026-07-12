@@ -1,0 +1,24 @@
+{
+  "name": "植物防线小游戏",
+  "short_name": "植物防线",
+  "description": "一个可在手机浏览器离线游玩的植物防线单机小游戏。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#8fd36b",
+  "theme_color": "#3d9b47",
+  "icons": [
+    {
+      "src": "./icons/pvz-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "lang": "zh-CN"
+}
